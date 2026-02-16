@@ -1,0 +1,13 @@
+diff --git a/go.mod b/go.mod
+index 5a31f06..fc8fe25 100644
+--- a/go.mod
++++ b/go.mod
+@@ -1,6 +1,7 @@
+ module github.com/env25/mpdlrc
+ 
+-go 1.21
++go 1.21.0
++
+ toolchain go1.22.5
+ 
+ require (
